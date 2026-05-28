@@ -1,98 +1,47 @@
+html, body, h1, h2, h3, h4, h5, h6 {
+  font-family: "Roboto", sans-serif;
+}
 
-*{ 
-     box-sizing: border-box;
-    margin: 0px;
-    padding: 0px;
+.section-title {
+  color: #4caf50;
+  font-weight: 700;
 }
-.container1{
-    background-color: lightgray;
-    margin: 40px;
-    width: 30%;
-      justify-content: right;
-     align-items: center;
-}
-.personal-info{
-    background-color: whitesmoke;
-    display: flexbox;
-    margin: 20px;
-    box-sizing: content-box;
-    width: 400px;
-    height: 80%vh;
-    border: 40px;
-}
-.personal-info img{
-    display: flex;
-    width: 400px;
-}
-.personal-info h2{
-    font-size: medium;
-    font-weight: bold;
-    margin: 40px;
-    padding-top: 40px;
 
+.skill-bar {
+  background: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 8px 0 16px;
 }
-.personal-info p{
-    margin: 20px;
-}
-.container2{
-    background-color: whitesmoke;
-    width: 65%;
-    margin: 40px;
-    justify-content: right;
-    align-items: center;
-}
-.container2 h1{
-    padding-bottom: 20px;
-     margin: 20px;
-     display: flex;
-}
-.container2 h2{
-    padding-top: 10px;
-    padding-bottom: 20px;
-     margin: 20px;
-}
-.container2 h3{
-    padding-top: 10px;
-    padding-bottom: 20px; 
-     margin: 20px;
-}
-.container2 p{
-    padding-bottom: 20px;
-    margin: 20px;
-    margin-right: 30px;
-}
-.container3{
-     background-color: whitesmoke;
-     padding-top: 30px;
-     margin: 40px;
-     width: 65%;
-}
-.container3 h1{
-    padding-bottom: 20px;
-     margin: 20px;
-}
-.container3 h2{
-    padding-top: 10px;
-    padding-bottom: 20px;
-     margin: 20px;
-}
-.container3 h3{
-    padding-top: 10px;
-    padding-bottom: 20px; 
-     margin: 20px;
-}
-.container3 p{
-    padding-bottom: 20px;
-    margin: 20px;
-    margin-right: 30px;
-}
-.container4{
-    background-color: rgb(55, 113, 55);
-    height: 100px;
-}
-.container4 p{
-    display: grid;
 
-   color: white;
-   text-align: center;
+.skill-bar span {
+  display: block;
+  height: 20px;
+  background: #4caf50;
 }
+
+/* Skill levels */
+.skill-bar .html { width: 50%; }
+.skill-bar .js { width: 75%; }
+.skill-bar .comm { width: 85%; }
+.skill-bar .english { width: 90%; }
+.skill-bar .french { width: 60%; }
+
+/* Footer styling */
+footer {
+  background-color: #4caf50;
+  color: white;
+  padding: 20px;
+}
+
+footer a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+footer a:hover {
+  opacity: 0.7;
+}
+
